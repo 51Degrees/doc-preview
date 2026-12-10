@@ -1,0 +1,5 @@
+<map id="tests.test_graph_options.GraphOptionTests" name="tests.test_graph_options.GraphOptionTests">
+<area shape="rect" id="Node000001" title="use_performance_graph and use_predictive_graph reach the native configuration as given,..." alt="" coords="5,81,191,126"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="31,5,165,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,47,101,81,95,79,96,51"/>
+</map>
