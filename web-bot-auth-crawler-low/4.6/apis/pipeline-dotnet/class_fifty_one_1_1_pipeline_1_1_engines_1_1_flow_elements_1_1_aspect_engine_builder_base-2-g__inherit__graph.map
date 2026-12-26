@@ -1,0 +1,23 @@
+<map id="FiftyOne.Pipeline.Engines.FlowElements.AspectEngineBuilderBase&lt; TBuilder, TEngine &gt;" name="FiftyOne.Pipeline.Engines.FlowElements.AspectEngineBuilderBase&lt; TBuilder, TEngine &gt;">
+<area shape="rect" id="Node000001" title="Abstract base class that exposes the common options that all 51Degrees engine builders should make us..." alt="" coords="5,208,257,269"/>
+<area shape="rect" id="Node000002" href="$class_fifty_one_1_1_pipeline_1_1_cloud_request_engine_1_1_flow_elements_1_1_cloud_aspect_engine_builder_base-2-g.html" title="Abstract base class that exposes the common options that all 51Degrees cloud engine builders should m..." alt="" coords="305,74,595,136"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,198,249,170,304,145,337,135,333,138,306,150,251,175,200,202"/>
+<area shape="rect" id="Node000006" href="$class_fifty_one_1_1_pipeline_1_1_cloud_request_engine_1_1_flow_elements_1_1_cloud_request_engine_builder.html" title="A fluent builder for CloudRequestEngine instances." alt="" coords="322,160,578,221"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="271,215,324,208,320,211,273,220"/>
+<area shape="rect" id="Node000007" href="$class_fifty_one_1_1_pipeline_1_1_engines_1_1_fifty_one_1_1_flow_elements_1_1_property_keyed_engine_builder_base-2-g.html" title="Builder for engines derived from PropertyKeyedEngine&lt;TData, TProfile&gt;." alt="" coords="322,246,578,324"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="272,256,324,265,319,267,273,262"/>
+<area shape="rect" id="Node000008" href="$class_fifty_one_1_1_pipeline_1_1_engines_1_1_flow_elements_1_1_on_premise_aspect_engine_builder_base-2-g.html" title="Abstract base class that exposes the common options that all 51Degrees on&#45;premise engine builders sho..." alt="" coords="312,349,588,410"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="194,275,248,305,306,333,340,348,334,348,304,338,246,310,194,280"/>
+<area shape="rect" id="Node000003" href="$class_examples_1_1_cloud_engine_1_1_flow_elements_1_1_simple_cloud_engine_builder.html" title="[class]" alt="" coords="656,5,914,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="600,68,688,49,683,52,602,73"/>
+<area shape="rect" id="Node000004" href="$class_fifty_one_1_1_pipeline_1_1_cloud_request_engine_1_1_flow_elements_1_1_cloud_pass_through_engine_builder.html" title="Builds a CloudPassThroughEngine for one part of the cloud service&#39;s response." alt="" coords="643,74,927,136"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="610,102,645,104,640,106,611,108"/>
+<area shape="rect" id="Node000005" href="$class_fifty_one_1_1_pipeline_1_1_cloud_request_engine_1_1_flow_elements_1_1_derived_cloud_engine_builder.html" title="Builder for the DerivedCloudEngine, which is added after a CloudRequestEngine, through the fluent or ..." alt="" coords="658,160,912,221"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="588,138,664,158,658,159,589,143"/>
+<area shape="rect" id="Node000009" href="$class_fifty_one_1_1_pipeline_1_1_engines_1_1_flow_elements_1_1_single_file_aspect_engine_builder_base-2-g.html" title="Abstract base class that exposes the common options that all on&#45;premise engine builders using a singl..." alt="" coords="651,349,919,410"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="603,377,653,379,648,380,604,382"/>
+<area shape="rect" id="Node000010" href="$class_examples_1_1_on_premise_engine_1_1_flow_elements_1_1_simple_on_premise_engine_builder.html" title="[class]" alt="" coords="975,301,1253,362"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="934,355,973,352,978,352,935,360"/>
+<area shape="rect" id="Node000011" href="$class_fifty_one_1_1_pipeline_1_1_engines_1_1_fifty_one_1_1_flow_elements_1_1_fifty_one_on_premis63071eb76b6b63a7498833e3cf3958da.html" title="A base class for engine builders for on&#45;premise engines that use a single data file and use the 51Deg..." alt="" coords="985,387,1243,466"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="935,398,987,408,982,408,935,404"/>
+</map>

@@ -1,0 +1,31 @@
+<map id="FlowElement" name="FlowElement">
+<area shape="rect" id="Node000001" title="A FlowElement is placed inside a pipeline It receives Evidence via a FlowData object It uses this to ..." alt="" coords="5,239,112,266"/>
+<area shape="rect" id="Node000002" href="$class_async.html" title=" " alt="" coords="223,31,283,58"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="65,223,78,188,98,146,124,105,158,69,189,52,224,45,220,49,191,57,161,73,128,108,102,149,83,190,71,224"/>
+<area shape="rect" id="Node000003" href="$class_engine.html" title="An Engine is an extension of a FlowElement which adds options such as restricting to a subset of prop..." alt="" coords="220,83,286,110"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="72,223,107,171,131,144,158,121,188,106,222,99,218,102,190,111,161,125,134,148,111,174,77,226"/>
+<area shape="rect" id="Node000009" href="$class_j_s_o_n_bundler_element.html" title="The JSONBundler aggregates all properties from FlowElements into a JSON object It is used for retriev..." alt="" coords="174,135,332,162"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="83,227,118,198,158,173,192,161,188,165,161,178,121,203,88,230"/>
+<area shape="rect" id="Node000010" href="$class_java_script_builder_element.html" title="The JavaScriptBuilder aggregates JavaScript properties from FlowElements in the pipeline." alt="" coords="160,187,346,214"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="125,232,200,213,197,217,128,237"/>
+<area shape="rect" id="Node000011" href="$class_never_run.html" title=" " alt="" coords="210,239,296,266"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="127,250,212,251,208,254,128,255"/>
+<area shape="rect" id="Node000012" href="$class_sequence_element.html" title="The SequenceElement stores session data regarding requests for client side JavaScript from the JavaSc..." alt="" coords="184,291,322,318"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="126,268,201,289,196,292,127,273"/>
+<area shape="rect" id="Node000013" href="$class_set_headers_element.html" title="Set response headers element class." alt="" coords="178,343,328,370"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="85,274,121,302,161,327,193,341,187,343,158,332,118,307,86,279"/>
+<area shape="rect" id="Node000014" href="$class_stop.html" title=" " alt="" coords="228,395,278,422"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="75,278,111,331,134,357,161,380,195,395,230,405,224,406,193,400,158,384,131,361,107,334,74,283"/>
+<area shape="rect" id="Node000015" href="$class_sync.html" title=" " alt="" coords="227,447,279,474"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="68,279,83,315,102,356,128,397,161,432,193,448,229,458,223,458,192,453,158,436,124,400,98,359,78,317,68,284"/>
+<area shape="rect" id="Node000004" href="$class_cloud_engine.html" title="This is a template for all 51Degrees cloud engines." alt="" coords="420,31,523,58"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="300,83,422,55,418,58,302,88"/>
+<area shape="rect" id="Node000007" href="$class_cloud_request_engine.html" title=" " alt="" coords="394,83,549,110"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="300,94,396,95,391,98,302,99"/>
+<area shape="rect" id="Node000008" href="$class_share_usage.html" title="The ShareUsage element sends usage data to 51Degrees in zipped batches." alt="" coords="422,135,521,162"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="301,105,424,136,419,138,301,110"/>
+<area shape="rect" id="Node000005" href="$class_browser_derived_cloud_engine.html" title="The cloud engine for the browserderived Element." alt="" coords="597,5,804,33"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="537,35,599,30,594,32,539,40"/>
+<area shape="rect" id="Node000006" href="$class_derived_cloud_engine.html" title="The cloud engine for the derived product, which gives HumanConfidence and HumanConfidenceSource." alt="" coords="624,57,777,85"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="538,50,626,61,621,63,539,55"/>
+</map>
