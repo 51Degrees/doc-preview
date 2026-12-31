@@ -1,0 +1,33 @@
+<map id="fiftyone\pipeline\engines\Engine" name="fiftyone\pipeline\engines\Engine">
+<area shape="rect" id="Node000001" title="An engine is an extension of the Pipeline Core flowElement class It allows for a cache,..." alt="" coords="212,179,393,223"/>
+<area shape="rect" id="Node000003" href="$classfiftyone_1_1pipeline_1_1cloudrequestengine_1_1_cloud_request_engine.html" title="Engine that makes a call to the 51Degrees cloud service." alt="" coords="441,40,699,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="337,166,384,129,440,95,472,84,467,87,442,99,387,133,340,170"/>
+<area shape="rect" id="Node000004" href="$classfiftyone_1_1pipeline_1_1devicedetection_1_1_device_detection_on_premise.html" title=" " alt="" coords="453,109,687,154"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="405,172,484,154,479,156,407,177"/>
+<area shape="rect" id="Node000005" href="$classfiftyone_1_1pipeline_1_1engines_1_1_cloud_engine_base.html" title="Intermediary between Engine and CloudEngine classes." alt="" coords="480,179,661,223"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="408,198,482,200,477,202,409,204"/>
+<area shape="rect" id="Node000013" href="$classfiftyone_1_1pipeline_1_1ipintelligence_1_1_ip_intelligence_on_premise.html" title="The on&#45;premise IP intelligence engine uses a local data file (.ipi) to generate a set of properties a..." alt="" coords="461,248,679,293"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="406,225,484,247,479,248,406,231"/>
+<area shape="rect" id="Node000014" href="$classfiftyone_1_1pipeline_1_1translation_1_1_translation_engine.html" title="Generic translation engine." alt="" coords="470,317,670,362"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="339,231,387,269,442,303,472,317,467,317,440,307,384,273,338,236"/>
+<area shape="rect" id="Node000002" href="$classfiftyone_1_1pipeline_1_1core_1_1_flow_element.html" title="A FlowElement is placed inside a Pipeline It receives Evidence via a FlowData object It uses this to ..." alt="" coords="5,179,164,223"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,198,213,200,209,202,180,204"/>
+<area shape="rect" id="Node000006" href="$classfiftyone_1_1pipeline_1_1cloudrequestengine_1_1_cloud_engine.html" title="This is a template for all 51Degrees cloud engines." alt="" coords="767,179,1026,223"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="676,198,770,201,764,201,677,204"/>
+<area shape="rect" id="Node000007" href="$classfiftyone_1_1pipeline_1_1cloudrequestengine_1_1_cloud_pass_through_engine.html" title="Reads one member of the cloud service&#39;s response that no other engine in this package reads,..." alt="" coords="1094,5,1352,50"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="933,167,1004,112,1047,84,1093,60,1120,52,1125,50,1095,65,1050,89,1007,117,936,171"/>
+<area shape="rect" id="Node000008" href="$classfiftyone_1_1pipeline_1_1cloudrequestengine_1_1_derived_cloud_engine.html" title="The cloud engine for the derived member of the cloud response, which holds HumanConfidence and HumanC..." alt="" coords="1094,75,1352,119"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="972,170,1093,129,1131,121,1136,119,1094,134,973,176"/>
+<area shape="rect" id="Node000009" href="$classfiftyone_1_1pipeline_1_1devicedetection_1_1_device_detection_cloud.html" title=" " alt="" coords="1106,144,1340,189"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="1041,183,1108,178,1103,179,1041,188"/>
+<area shape="rect" id="Node000010" href="$classfiftyone_1_1pipeline_1_1devicedetection_1_1_hardware_profile_cloud.html" title=" " alt="" coords="1106,213,1340,258"/>
+<area shape="poly" id="edge9_Node000006_Node000010" title=" " alt="" coords="1041,214,1108,223,1103,223,1041,219"/>
+<area shape="rect" id="Node000011" href="$classfiftyone_1_1pipeline_1_1geolocation_1_1_geo_location_cloud.html" title=" " alt="" coords="1120,283,1326,327"/>
+<area shape="poly" id="edge10_Node000006_Node000011" title=" " alt="" coords="973,226,1094,268,1136,282,1131,282,1093,273,972,232"/>
+<area shape="rect" id="Node000012" href="$classfiftyone_1_1pipeline_1_1ipintelligence_1_1_ip_intelligence_cloud.html" title="The IP intelligence cloud engine requires the 51Degrees CloudRequestEngine to be placed in a pipeline..." alt="" coords="1114,352,1332,397"/>
+<area shape="poly" id="edge11_Node000006_Node000012" title=" " alt="" coords="979,227,1015,246,1047,268,1063,287,1071,305,1079,322,1095,338,1117,352,1112,351,1092,342,1075,325,1067,307,1059,290,1044,272,1012,250,978,232"/>
+<area shape="rect" id="Node000015" href="$classfiftyone_1_1pipeline_1_1ipintelligence_1_1translation_1_1_countries_translation_engine.html" title="Engine 2: translates the weighted English country names from Engine 1 into the browser language,..." alt="" coords="758,283,1035,327"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="686,325,755,320,761,319,686,330"/>
+<area shape="rect" id="Node000016" href="$classfiftyone_1_1pipeline_1_1ipintelligence_1_1translation_1_1_country_code_translation_engine.html" title="Engine 1: translates the weighted ISO country codes emitted by the IP intelligence engine (CountryCod..." alt="" coords="747,352,1046,397"/>
+<area shape="poly" id="edge15_Node000014_Node000016" title=" " alt="" coords="686,349,750,359,745,358,686,355"/>
+</map>

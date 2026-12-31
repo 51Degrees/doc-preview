@@ -1,0 +1,27 @@
+<map id="fiftyone_pipeline_engines.datakeyed_cache.DataKeyedCache" name="fiftyone_pipeline_engines.datakeyed_cache.DataKeyedCache">
+<area shape="rect" id="Node000001" title="A data keyed cache is the base class for caches used in the pipeline It does nothing on its own and s..." alt="" coords="115,352,374,397"/>
+<area shape="rect" id="Node000003" href="$classfiftyone__pipeline__engines_1_1basic__dictionary__cache_1_1_basic_dictionary_cache.html" title="A simple cache that stores its results in a dictionary." alt="" coords="422,144,706,189"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="291,341,525,190,530,188,294,346"/>
+<area shape="rect" id="Node000008" href="$classfiftyone__pipeline__engines_1_1lru__cache_1_1_l_r_u_engine_cache.html" title="An instance of DataKeyed cache using a least recently used (LRU) method." alt="" coords="460,283,668,327"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="365,346,462,327,457,329,367,351"/>
+<area shape="rect" id="Node000010" href="$classfiftyone__pipeline__engines_1_1tracker_1_1_tracker.html" title="A tracker is an instance of datakeyed cache which, if a result is found in the cache,..." alt="" coords="444,352,684,397"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="389,372,446,374,441,375,390,377"/>
+<area shape="rect" id="Node000012" href="$classtests_1_1test__element__data__pools_1_1_dictionary_cache.html" title=" " alt="" coords="459,421,669,466"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="366,398,461,421,456,421,366,403"/>
+<area shape="rect" id="Node000013" href="$classtests_1_1test__engines_1_1_test_cache.html" title=" " alt="" coords="459,490,669,518"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="289,403,351,442,423,476,461,489,456,489,421,481,349,446,288,408"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,360,67,388"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="82,372,116,373,112,376,84,377"/>
+<area shape="rect" id="Node000004" href="$classtests_1_1test__cloudengine__cache_1_1_recording_cache.html" title=" " alt="" coords="776,5,951,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="614,133,679,96,753,60,787,49,783,52,755,65,682,101,616,138"/>
+<area shape="rect" id="Node000005" href="$classtests_1_1test__cloudrequestengine__cache_1_1_always_hit_cache.html" title=" " alt="" coords="755,75,972,119"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="678,137,767,119,762,121,680,142"/>
+<area shape="rect" id="Node000006" href="$classtests_1_1test__human__confidence_1_1_recording_cache.html" title=" " alt="" coords="756,144,971,189"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="722,164,758,166,753,167,723,169"/>
+<area shape="rect" id="Node000007" href="$classtests_1_1test__set__value_1_1_copying_cache.html" title=" " alt="" coords="759,213,968,258"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="679,190,767,212,761,213,679,195"/>
+<area shape="rect" id="Node000009" href="$classtests_1_1test__lru__cache_1_1_own_cache_engine_cache.html" title=" " alt="" coords="771,283,956,327"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="684,302,774,305,768,305,684,308"/>
+<area shape="rect" id="Node000011" href="$classfiftyone__pipeline__engines__fiftyone_1_1share__usage__tracker_1_1_share_usage_tracker.html" title="The ShareUsageTracker is used by the ShareUsageElement to determine whether to put evidence into a bu..." alt="" coords="754,352,973,413"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="699,375,756,379,751,380,700,381"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="fiftyoneDegreesWebBotAuthResult" name="fiftyoneDegreesWebBotAuthResult">
+<area shape="rect" id="Node000001" title="What the headers say." alt="" coords="128,190,332,235"/>
+<area shape="rect" id="Node000002" href="$structfiftyone_degrees_web_bot_auth_string.html" title="A property that is a string." alt="" coords="5,5,210,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,61,218,189,213,190,129,65"/>
+<area shape="rect" id="Node000003" href="$structfiftyone_degrees_web_bot_auth_time.html" title="A property that is a point in time." alt="" coords="234,14,472,42"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="342,54,314,109,276,168,255,192,252,187,272,164,310,107,338,57"/>
+</map>

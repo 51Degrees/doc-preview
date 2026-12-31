@@ -1,0 +1,4 @@
+var classtests_1_1test__cloud__data__set__value_1_1_cloud_data_set_value_tests =
+[
+    [ "test_every_read_of_cloud_device_data_gives_the_set_value", "classtests_1_1test__cloud__data__set__value_1_1_cloud_data_set_value_tests.html#a28d66743998115f8a188bdd81a48d16d", null ]
+];

@@ -1,0 +1,11 @@
+<map id="fiftyone_pipeline_cloudrequestengine.browserderived.BrowserDerivedCloud" name="fiftyone_pipeline_cloudrequestengine.browserderived.BrowserDerivedCloud">
+<area shape="rect" id="Node000001" title="Cloud engine for the &quot;browserderived&quot; section of the cloud response, whose properties are available a..." alt="" coords="5,359,379,404"/>
+<area shape="rect" id="Node000002" href="$classfiftyone__pipeline__cloudrequestengine_1_1cloudengine_1_1_cloud_engine.html" title="This is a template for all 51Degrees cloud engines." alt="" coords="16,266,368,311"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,325,194,360,190,357,190,329"/>
+<area shape="rect" id="Node000003" href="$classfiftyone__pipeline__engines_1_1engine_1_1_engine.html" title="An engine is an extension of the FlowElement class that adds extra functionality." alt="" coords="72,174,312,218"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="193,232,194,267,190,265,191,236"/>
+<area shape="rect" id="Node000004" href="$classfiftyone__pipeline__core_1_1flowelement_1_1_flow_element.html" title="A FlowElement is placed inside a Pipeline It receives Evidence via a FlowData object It uses this to ..." alt="" coords="65,81,319,126"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="193,139,195,174,189,173,191,144"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="161,5,223,33"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="193,46,195,81,189,80,191,51"/>
+</map>

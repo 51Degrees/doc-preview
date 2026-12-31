@@ -1,0 +1,11 @@
+<map id="CloudEngine" name="CloudEngine">
+<area shape="rect" id="Node000001" title="This is a template for all 51Degrees cloud engines." alt="" coords="159,157,261,184"/>
+<area shape="rect" id="Node000004" href="$class_browser_derived_cloud_engine.html" title="The cloud engine for the browserderived Element." alt="" coords="5,232,212,260"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="182,193,128,234,125,230,177,194"/>
+<area shape="rect" id="Node000005" href="$class_derived_cloud_engine.html" title="The cloud engine for the derived product, which gives HumanConfidence and HumanConfidenceSource." alt="" coords="236,232,389,260"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="242,191,297,232,292,232,240,196"/>
+<area shape="rect" id="Node000002" href="$class_engine.html" title="An Engine is an extension of a FlowElement which adds options such as restricting to a subset of prop..." alt="" coords="177,81,242,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,122,212,157,207,155,208,127"/>
+<area shape="rect" id="Node000003" href="$class_flow_element.html" title="A FlowElement is placed inside a pipeline It receives Evidence via a FlowData object It uses this to ..." alt="" coords="157,5,263,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="211,46,212,81,207,80,209,51"/>
+</map>
